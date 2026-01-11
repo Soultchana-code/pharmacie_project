@@ -1,0 +1,4 @@
+- [x] Remove unused MyApp and MyHomePage classes from main.dart
+- [ ] Fix AuthProvider in main.dart to use InMemoryAuthProvider
+- [ ] Fix OrdersProvider in main.dart to use OrderProvider
+- [ ] Update widget_test.dart to use PharmacieApp instead of MyApp
